@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portofolio Toy Story</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Awan Toy Story -->
+<div class="cloud c1"></div>
+<div class="cloud c2"></div>
+<div class="cloud c3"></div>
+
+<div class="book">
+
+    <!-- Slide 1 -->
+    <section class="page active">
+        <h1></h1>
+        <img src="photo1.jpeg" class="profile">
+        <h2>Sahara Siti Mariyam</h2>
+        <p>Mahasiswa Politeknik Pajajaran | Jurusan teknologi komputer</p>
+
+        <button onclick="nextPage()">Mulai</button>
+        <button onclick="skipToEnd()">Skip</button>
+    </section>
+
+    <!-- Slide 2 -->
+    <section class="page">
+        <h1>📋 Data Diri</h1>
+
+        <div class="card">
+            <p><b>Nama :</b> Sahara Siti Mariyam</p>
+            <p><b>Mahasiswa :</b> Politeknik Pajajaran</p>
+            <p><b>Jurusan :</b> teknologi komputer</p>
+            <p><b>Alamat :</b> Jln. Cililin, Kab. Bandung Barat
+            <p><b>Email :</b> saharasitim@gmail.com</p>
+            <p><b>Instagram:</b> mrymsaharaa</p>
+            
+        </div>
+
+        <div class="btn-group">
+            <button onclick="prevPage()">Prev</button>
+            <button onclick="nextPage()">Next</button>
+        </div>
+    </section>
+
+    <!-- Slide Tentang Saya -->
+<section class="page">
+    <h1>👩 Tentang Saya</h1>
+
+    <div class="card">
+        <p> 
+           Halo,Saya sahara mahasiswa politeknik pajajaran yang memiliki
+           minat di bidang teknologi informasi, khususnya desaign web dan pemrograman.
+            
+    
+    <div class="btn-group">
+        <button onclick="prevPage()">Prev</button>
+        <button onclick="nextPage()">Next</button>
+    </div>
+</section>
+
+    <!-- Slide 3 -->
+    <section class="page">
+        <h1>💻 Keahlian</h1>
+
+        <div class="skill">
+            <span>HTML</span>
+            <div class="bar"><div class="fill html">70%</div></div>
+        </div>
+
+        <div class="skill">
+            <span>CSS</span>
+            <div class="bar"><div class="fill css">85%</div></div>
+        </div>
+
+        <div class="skill">
+            <span>JavaScript</span>
+            <div class="bar"><div class="fill js">75%</div></div>
+        </div>
+
+        <div class="skill">
+            <span>Microsoft Office</span>
+            <div class="bar"><div class="fill office">95%</div></div>
+        </div>
+
+        <div class="btn-group">
+            <button onclick="prevPage()">Prev</button>
+            <button onclick="nextPage()">Next</button>
+        </div>
+    </section>
+
+    <!-- Slide 4 -->
+    <section class="page">
+        <h1>🚀 Karya</h1>
+
+        <div class="portfolio">
+
+            <div class="project">
+                <h3>Website Profil</h3>
+                <p>Website profil pribadi menggunakan HTML dan CSS.</p>
+            </div>
+
+            <div class="project">
+                <h3>Desain Poster</h3>
+                <p>Membuat desain poster menggunakan Canva.</p>
+            </div>
+
+            <div class="project">
+                <h3>Aplikasi Excel</h3>
+                <p>Mengelola data nilai dan gaji menggunakan Excel.</p>
+            </div>
+
+        </div>
+
+        <div class="btn-group">
+            <button onclick="prevPage()">Prev</button>
+            <button onclick="nextPage()">Next</button>
+        </div>
+    </section>
+
+    <!-- Slide 5 -->
+    <section class="page">
+        <h1>⭐ Terima Kasih ⭐</h1>
+        <p>Terima Kasih telah mengunjungi profil saya.</p>
+
+        <div class="btn-group">
+            <button onclick="prevPage()">Prev</button>
+        </div>
+    </section>
+
+</div>
+
+<script>
+let currentPage = 0;
+const pages = document.querySelectorAll('.page');
+
+function showPage(index){
+    pages.forEach(page=>{
+        page.classList.remove('active');
+    });
+    pages[index].classList.add('active');
+}
+
+function nextPage(){
+    if(currentPage < pages.length-1){
+        currentPage++;
+        showPage(currentPage);
+    }
+}
+
+function prevPage(){
+    if(currentPage > 0){
+        currentPage--;
+        showPage(currentPage);
+    }
+}
+
+function skipToEnd(){
+    currentPage = pages.length-1;
+    showPage(currentPage);
+}
+</script>
+
+</body>
+</html>
